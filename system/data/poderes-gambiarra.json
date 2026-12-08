@@ -205,7 +205,7 @@
       "limiteAtivo": 2,
       "limiteFora": 3,
       "efeitosPossiveis": [],
-      "obsSeguranca": "Pode assustar — cheque se está tudo bem."
+      "obsSeguranca": "Pode assustar - cheque se está tudo bem."
     }
   },
 
@@ -310,7 +310,7 @@
       "limiteAtivo": 2,
       "limiteFora": 3,
       "efeitosPossiveis": [],
-      "obsSeguranca": "Sempre com consentimento — sem invadir pensamento."
+      "obsSeguranca": "Sempre com consentimento - sem invadir pensamento."
     }
   },
 
@@ -337,7 +337,7 @@
       "limiteAtivo": 2,
       "limiteFora": 3,
       "efeitosPossiveis": [],
-      "obsSeguranca": "Evite desconforto sensorial — descreva como ‘luz suave’ se preciso."
+      "obsSeguranca": "Evite desconforto sensorial - descreva como ‘luz suave’ se preciso."
     }
   },
   {
