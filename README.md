@@ -9,23 +9,16 @@ e consequências emocionais, ambientado no **Nó / Circuito**.
 
 ---
 
-> Ao iniciar o mundo pela primeira vez como GM, o sistema cria automaticamente  
-> os compêndios **⚡ Poderes Gambiarra**, **🎒 Itens do Nó**, **📖 Aventuras do Nó**  
-> e **🎭 Elenco & Entidades**, importando todo o conteúdo inicial sem setup manual.
+> Ao iniciar um mundo novo como GM, o sistema cria e popula automaticamente  
+> os 4 compêndios editáveis do mundo (**⚡ Poderes Gambiarra**, **🎒 Itens do Nó**,  
+> **📖 Aventuras do Nó** e **🎭 Elenco & Entidades**) diretamente a partir  
+> dos arquivos `system/data/*.json` - sem compêndios duplicados e sem setup manual.
 
 ---
 
 ## 📦 Versão atual
 
-## [0.7.3] GAMBIARRA.SYS6 - v0.7.3
-
-### Correções de Seed Automático e Ícones Nativos
-
-- **Seed automático unificado (`init.js`):** Consolidado o hook `ready` assíncrono para criar e popular automaticamente os 4 compêndios (*Poderes*, *Itens*, *Aventuras* e *Elenco*) ao iniciar um mundo novo como GM.
-- **Catálogo completo de 15 itens (`seed-compendiums.js`):** Priorizado o carregamento direto via `data/itens-no.json`, evitando que mundos novos herdem apenas os 4 itens legados do pack compilado antigo.
-- **Ícones nativos do Foundry VTT:** Substituídos caminhos de ícones externos (`.webp`) por SVGs nativos do core (`icons/svg/*.svg`), eliminando erros `404 Not Found` no console.
-  
-### **v0.7.2 - Alinhamento Canônico, Itens Reativos & Aventura Pronta**
+### **v0.7.3 - Fonte Única em JSON, Itens Reativos a BUG & Aventura Pronta**
 
 > O sistema agora **sabe quem o personagem é**, reage aos **BUGs** com itens  
 > e já vem com uma **aventura completa pronta para jogar**.
@@ -118,8 +111,8 @@ Itens são **extensões narrativas das escolhas do grupo**. Cada item possui **1
 
 Ao criar um mundo com o sistema, o GM recebe automaticamente nos compêndios:
 
-- **40 Poderes Gambiarra** catalogados em 5 categorias
-- **15 Itens do Nó** (incluindo relíquias, consumíveis e itens estranhos)
+- **Poderes Gambiarra** catalogados em 5 categorias (`data/poderes-gambiarra.json`)
+- **15 Itens do Nó** oficiais (`data/itens-no.json`)
 - **Aventura Pronta:** *O Parque dos Pixels Perdidos* (5 páginas estruturadas para sessão de 60–90 min)
 - **Elenco & Entidades:** 4 personagens pré-prontos e 3 entidades (*A Pessoa Estranha*, *Criatura de Erro* e *Sentinela de Observação*)
 
@@ -133,10 +126,14 @@ Ao criar um mundo com o sistema, o GM recebe automaticamente nos compêndios:
 
   ```text
   [https://raw.githubusercontent.com/adambravo79/gambiarra-sys6/main/system/system.json](https://raw.githubusercontent.com/adambravo79/gambiarra-sys6/main/system/system.json)
+  ```
+
+---
 
 ## 📜 Licença
 
-Creative Commons BY-NC-ND 4.0  
+Creative Commons BY-NC-ND 4.0
+
 Uso comercial proibido sem autorização do autor.
 
 Autor: André "AdamBravo79" Nascimento

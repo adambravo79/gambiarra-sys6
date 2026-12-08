@@ -4,17 +4,50 @@ Todas as mudanças notáveis neste projeto serão documentadas aqui.
 
 ## [0.7.3] GAMBIARRA.SYS6 - v0.7.3
 
-### Correções de Seed Automático e Ícones Nativos
+### Fonte Única da Verdade (JSON), Itens Reativos a BUG e Aventura Pronta
 
-- **Seed automático unificado (`init.js`):** Consolidado o hook `ready` assíncrono para criar e popular automaticamente os 4 compêndios (*Poderes*, *Itens*, *Aventuras* e *Elenco*) ao iniciar um mundo novo como GM.
-- **Catálogo completo de 15 itens (`seed-compendiums.js`):** Priorizado o carregamento direto via `data/itens-no.json`, evitando que mundos novos herdem apenas os 4 itens legados do pack compilado antigo.
-- **Ícones nativos do Foundry VTT:** Substituídos caminhos de ícones externos (`.webp`) por SVGs nativos do core (`icons/svg/*.svg`), eliminando erros `404 Not Found` no console.
+Esta release elimina a duplicidade de compêndios binários no sistema, consolida todo o conteúdo jogável em arquivos JSON auditáveis e completa a paridade mecânica com o manual.
+
+---
+
+### 📦 Arquitetura de Compêndios (Zero Binários LevelDB)
+
+- Removidos os bancos binários pré-compilados (`system/packs/`) e o bloco `packs` do `system.json`, eliminando compêndios duplicados na barra lateral do Foundry VTT.
+- Todo o conteúdo inicial agora é gerado **uma única vez** ao abrir um mundo novo como GM a partir de `system/data/*.json`:
+  - `data/poderes-gambiarra.json` → **⚡ Poderes Gambiarra** (`world.gambiarra-poderes`)
+  - `data/itens-no.json` → **🎒 Itens do Nó** (`world.gambiarra-itens`)
+  - `data/aventura-parque.json` → **📖 Aventuras do Nó** (`world.gambiarra-aventuras`) e **🎭 Elenco & Entidades** (`world.gambiarra-elenco`)
+- Consolidado o hook `ready` assíncrono em `init.js` para executar os seeds automaticamente e sem conflitos.
+
+### 🎒 Itens do Nó & Reação a BUG (5º Efeito)
+
+- Adicionado o 5º efeito travado de item: **🐞 Suavizar/anular BUG** (reativo).
+- Itens com efeito `bug` exibem um botão dedicado **🐞** na ficha do personagem (ficando ocultos no dropdown pré-rolagem de *Rolar Desafio*), postando o card narrativo no chat e consumindo 1 carga se forem consumíveis.
+- Catálogo base (`itens-no.json`) expandido para **15 itens** oficiais, utilizando ícones nativos SVG do core do Foundry VTT (`icons/svg/*.svg`, sem erros `404`).
+
+### 📖 Aventura Pronta & Elenco
+
+- **O Parque dos Pixels Perdidos:** Diário estruturado em 5 páginas navegáveis pronto para rodar em 1 sessão (60–90 min).
+- **Elenco & Entidades:** 4 personagens pré-prontos (*Léo*, *Bia*, *Maya* e *Theo*) e 3 Entidades do Nó (*A Pessoa Estranha*, *Criatura de Erro* e *Sentinela de Observação*).
+
+### 🧩 Arquétipos, Ficha de NPC & CI/CD
+
+- Corrigido o `GambiarraCharacterModel` (`TypeDataModel`) para persistir `arquetipoTagline`, `arquetipoItemInicial`, `arquetipoComoAjuda`, `arquetipoQuandoBrilha` e `arquetipoPoderSugerido` no Foundry V12, com `migrateData` automático para fichas existentes.
+- Padronizado o nome canônico **A Líder** e sincronizado `data/arquetipos.json` com `scripts/archetypes.js`.
+- Atualizada a ficha de NPC (`actor-npc.html`) para exibir `system.threat` e `system.description`.
+- Corrigida a URL de download em `system.json` (`github.com`) e adicionado workflow do **GitHub Actions** para publicar tags e `.zip` de release automaticamente.
 
 ## [0.7.2] GAMBIARRA.SYS6 - v0.7.2
 
 ### Alinhamento Canônico, Itens Reativos a BUG e Aventura Pronta
 
 Esta release fecha o ciclo de paridade mecânica com o manual do **GAMBIARRA.SYS6**, adiciona conteúdo jogável pronto para mesa e automatiza o empacotamento de releases.
+
+### Correções de Seed Automático e Ícones Nativos
+
+- **Seed automático unificado (`init.js`):** Consolidado o hook `ready` assíncrono para criar e popular automaticamente os 4 compêndios (*Poderes*, *Itens*, *Aventuras* e *Elenco*) ao iniciar um mundo novo como GM.
+- **Catálogo completo de 15 itens (`seed-compendiums.js`):** Priorizado o carregamento direto via `data/itens-no.json`, evitando que mundos novos herdem apenas os 4 itens legados do pack compilado antigo.
+- **Ícones nativos do Foundry VTT:** Substituídos caminhos de ícones externos (`.webp`) por SVGs nativos do core (`icons/svg/*.svg`), eliminando erros `404 Not Found` no console
 
 ---
 

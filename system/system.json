@@ -7,24 +7,6 @@
     "minimum": "12",
     "verified": "12"
   },
-  "packs": [
-    {
-      "name": "gambiarra-poderes",
-      "label": "⚡ Poderes Gambiarra",
-      "type": "Item",
-      "path": "packs/gambiarra-poderes",
-      "system": "gambiarra-sys6",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
-    },
-    {
-      "name": "gambiarra-itens",
-      "label": "🎒 Itens do Nó",
-      "type": "Item",
-      "path": "packs/gambiarra-itens",
-      "system": "gambiarra-sys6",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
-    }
-  ],
   "relationships": {
     "recommends": [
       { "id": "dice-so-nice", "type": "module" }

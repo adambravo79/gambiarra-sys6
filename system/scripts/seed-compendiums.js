@@ -191,52 +191,25 @@ async function ensureWorldItemsPack() {
 export async function seedWorldFromSystemPackIfEmpty() {
   if (!game.user.isGM) return;
 
-  const worldPack = await ensureWorldPowersPack();
-  if (!worldPack) return;
+  let worldPack = game.packs.get(WORLD_PACK);
+  if (!worldPack) {
+    worldPack = await CompendiumCollection.createCompendium({
+      label: "⚡ Poderes Gambiarra",
+      name: "gambiarra-poderes",
+      type: "Item",
+      system: "gambiarra-sys6",
+      package: "world",
+    });
+  }
 
   await worldPack.getIndex();
-  if (worldPack.index.size > 0) {
-    console.log(
-      "GAMBIARRA.SYS6 | world.gambiarra-poderes já tem conteúdo; não seedo.",
-    );
-    return;
-  }
+  if (worldPack.index.size > 0) return;
 
-  const basePack = game.packs.get(SYSTEM_PACK);
-  if (!basePack) {
-    ui.notifications.warn(
-      "Pack base do sistema não encontrado (gambiarra-sys6.gambiarra-poderes).",
-    );
-    return;
-  }
+  const powers = await fetchJson(POWERS_JSON_PATH);
+  if (!Array.isArray(powers) || !powers.length) return;
 
-  await basePack.getIndex();
-  if (basePack.index.size === 0) {
-    console.warn(
-      "GAMBIARRA.SYS6 | Pack base do sistema está vazio. Vou tentar seed pelo JSON.",
-    );
-    await seedWorldFromJsonIfEmpty();
-    return;
-  }
-
-  const ids = basePack.index.map((e) => e._id);
-  const docs = [];
-
-  for (const id of ids) {
-    const doc = await basePack.getDocument(id);
-    const data = doc.toObject();
-    delete data._id;
-    docs.push(data);
-  }
-
-  await Item.createDocuments(docs, { pack: worldPack.collection });
-
-  console.log(
-    `GAMBIARRA.SYS6 | Seed concluído: ${docs.length} poderes em ${worldPack.collection}`,
-  );
-  ui.notifications.info(
-    `✅ Seed: ${docs.length} poderes no compêndio do mundo.`,
-  );
+  await Item.createDocuments(powers, { pack: worldPack.collection });
+  ui.notifications.info(`✅ Seed: ${powers.length} poderes criados em ⚡ Poderes Gambiarra.`);
 }
 
 export async function seedWorldFromJsonIfEmpty() {
