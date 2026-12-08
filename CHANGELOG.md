@@ -13,7 +13,7 @@ Todas as mudanças notáveis neste projeto serão documentadas aqui.
 
 ### Fonte Única da Verdade (JSON), Itens Reativos a BUG e Aventura Pronta
 
-Esta release elimina a duplicidade de compêndios binários no sistema, consolida todo o conteúdo jogável em arquivos JSON auditáveis e completa a paridade mecânica com o manual.
+Esta release elimina a duplicidade de compêndios binários no sistema, consolida todo o conteúdo jogável em arquivos JSON auditáveis e completa a paridade mecânica com o manual do jogo.
 
 ---
 
