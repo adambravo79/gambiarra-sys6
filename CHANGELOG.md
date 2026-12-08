@@ -2,6 +2,13 @@
 
 Todas as mudanças notáveis neste projeto serão documentadas aqui.
 
+## [0.7.4] GAMBIARRA.SYS6 - v0.7.4
+
+### Remoção de Arquivo Legado (`itens.js`) e URLs Estáveis (`latest`)
+
+- **Limpeza de importação legada (`init.js`):** Removidas as referências residuais a `scripts/itens.js` (`GambiarraItem`), passando a utilizar o `documentClass` nativo de `Item` aliado aos `TypeDataModel` do sistema (`GambiarraItemModel` e `GambiarraPoderModel`), eliminando o erro `404 Not Found` no carregamento.
+- **Manifesto e Download estáveis (`system.json`):** Atualizadas as URLs de `manifest` e `download` para apontar diretamente para `/releases/latest/download/`, garantindo atualizações automáticas sem necessidade de alterar links a cada nova versão.
+
 ## [0.7.3] GAMBIARRA.SYS6 - v0.7.3
 
 ### Fonte Única da Verdade (JSON), Itens Reativos a BUG e Aventura Pronta

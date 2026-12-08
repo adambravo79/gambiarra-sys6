@@ -1,10 +1,9 @@
-// scripts/init.js — v0.7.0a
+// scripts/init.js — v0.7.4
 // Foundry V12
 
 import { GambiarraActor } from "./actor.js";
 import { GambiarraActorSheet } from "./actor-sheet.js";
 
-import { GambiarraItem } from "./itens.js";
 import { GambiarraItemSheet } from "./item-sheet.js";
 
 import { GambiarraCharacterModel } from "./data/actor-character-model.js";
@@ -21,11 +20,10 @@ import {
 import { ARCHETYPES, applyArchetypeToSystem, getArchetype } from "./archetypes.js";
 
 Hooks.once("init", () => {
-  console.log("🪢 GAMBIARRA.SYS6 | Inicializando sistema (v0.7.0a)");
+  console.log("🪢 GAMBIARRA.SYS6 | Inicializando sistema (v0.7.4)");
 
-  // Document classes
+  // Document classes (Item usa o documentClass nativo + dataModels)
   CONFIG.Actor.documentClass = GambiarraActor;
-  CONFIG.Item.documentClass = GambiarraItem;
 
   // Data models
   CONFIG.Item.dataModels = {
