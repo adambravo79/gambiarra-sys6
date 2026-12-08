@@ -99,7 +99,7 @@ function validateItemsArray(arr) {
   }
 
   const seen = new Set();
-  const allowed = new Set(["reduzir", "roxo", "hackear", "trocar"]);
+  const allowed = new Set(["reduzir", "roxo", "bug", "hackear", "trocar"]);
 
   for (const it of arr) {
     if (!it?.name || !it?.type) throw new Error("Item sem name/type no JSON.");

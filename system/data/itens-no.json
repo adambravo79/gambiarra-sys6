@@ -1,10 +1,61 @@
 [
   {
+    "name": "Bússola Estranha",
+    "type": "item",
+    "img": "icons/tools/navigation/compass-brass-blue.webp",
+    "system": {
+      "descricao": "Aponta para algo importante na cena ou no Nó, nunca para o norte.",
+      "categoria": "direcao",
+      "tipoItem": "reliquia",
+      "cargasMax": 1,
+      "cargas": 1,
+      "usado": false,
+      "efeito": "reduzir",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
+    "name": "Mapa que Muda",
+    "type": "item",
+    "img": "icons/sundries/scrolls/scroll-bound-blue-white.webp",
+    "system": {
+      "descricao": "Se reorganiza sozinho conforme as escolhas do grupo, revelando atalhos e setores do Circuito.",
+      "categoria": "direcao",
+      "tipoItem": "reliquia",
+      "cargasMax": 1,
+      "cargas": 1,
+      "usado": false,
+      "efeito": "reduzir",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
+    "name": "Olho de Drone",
+    "type": "item",
+    "img": "icons/commodities/tech/lens-blue.webp",
+    "system": {
+      "descricao": "Uma lente flutuante que enxerga lugares inacessíveis, frestas e circuitos escondidos.",
+      "categoria": "direcao",
+      "tipoItem": "consumivel",
+      "cargasMax": 3,
+      "cargas": 3,
+      "usado": false,
+      "efeito": "roxo",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
     "name": "Chave (Quase) Universal",
     "type": "item",
-    "img": "icons/tools/misc/toolbox.webp",
+    "img": "icons/sundries/misc/key-steel.webp",
     "system": {
-      "descricao": "Uma chave que abre quase qualquer coisa. Às vezes, ela abre a coisa errada.",
+      "descricao": "Abre quase tudo… mas nunca exatamente do jeito esperado.",
       "categoria": "gambiarra",
       "tipoItem": "reliquia",
       "cargasMax": 1,
@@ -17,11 +68,62 @@
     }
   },
   {
-    "name": "Escudo de Luz",
+    "name": "Fita de Pixel",
+    "type": "item",
+    "img": "icons/tools/hand/roll-tape-grey.webp",
+    "system": {
+      "descricao": "Gruda, remenda ou estabiliza qualquer superfície ou objeto por alguns minutos.",
+      "categoria": "gambiarra",
+      "tipoItem": "consumivel",
+      "cargasMax": 3,
+      "cargas": 3,
+      "usado": false,
+      "efeito": "bug",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
+    "name": "Kit de Conserto Improvisado",
     "type": "item",
     "img": "icons/tools/misc/toolbox.webp",
     "system": {
-      "descricao": "Uma tela brilhante que te protege por um instante. Ela chama atenção e ilumina o caminho.",
+      "descricao": "Faz algo quebrado ou travado funcionar só dessa vez, mesmo que gere uma complicação depois.",
+      "categoria": "gambiarra",
+      "tipoItem": "consumivel",
+      "cargasMax": 2,
+      "cargas": 2,
+      "usado": false,
+      "efeito": "reduzir",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
+    "name": "Capa de Dados",
+    "type": "item",
+    "img": "icons/equipment/back/cloak-collared-blue.webp",
+    "system": {
+      "descricao": "Reage a ameaças inesperadas, distorcendo pixels ao redor para proteger quem a veste.",
+      "categoria": "protecao",
+      "tipoItem": "reliquia",
+      "cargasMax": 1,
+      "cargas": 1,
+      "usado": false,
+      "efeito": "bug",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
+    "name": "Escudo de Luz",
+    "type": "item",
+    "img": "icons/equipment/shield/heater-crystal-blue.webp",
+    "system": {
+      "descricao": "Uma tela brilhante que surge quando alguém protege outra pessoa, iluminando o caminho.",
       "categoria": "protecao",
       "tipoItem": "reliquia",
       "cargasMax": 1,
@@ -34,11 +136,96 @@
     }
   },
   {
+    "name": "Botas Magnéticas",
+    "type": "item",
+    "img": "icons/equipment/feet/boots-armored-steel.webp",
+    "system": {
+      "descricao": "Impedem quedas e permitem caminhar firme em plataformas instáveis ou superfícies estranhas.",
+      "categoria": "protecao",
+      "tipoItem": "reliquia",
+      "cargasMax": 1,
+      "cargas": 1,
+      "usado": false,
+      "efeito": "bug",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
+    "name": "Frasco Vazio",
+    "type": "item",
+    "img": "icons/consumables/potions/bottle-round-empty-glass.webp",
+    "system": {
+      "descricao": "Pode guardar qualquer coisa… sons, luzes, estática ou até uma ideia solta no ar.",
+      "categoria": "estranho",
+      "tipoItem": "consumivel",
+      "cargasMax": 1,
+      "cargas": 1,
+      "usado": false,
+      "efeito": "hackear",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
+    "name": "Relógio Parado",
+    "type": "item",
+    "img": "icons/sundries/misc/watch-pocket-gold.webp",
+    "system": {
+      "descricao": "Os ponteiros não andam, mas vibram e reagem sempre que o tempo ou um loop se comporta mal.",
+      "categoria": "estranho",
+      "tipoItem": "reliquia",
+      "cargasMax": 1,
+      "cargas": 1,
+      "usado": false,
+      "efeito": "hackear",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
+    "name": "Caixa que Sussurra",
+    "type": "item",
+    "img": "icons/containers/boxes/box-ornate-wood-gold.webp",
+    "system": {
+      "descricao": "Dá dicas confusas em voz baixa quando aberta, mas nunca mente.",
+      "categoria": "estranho",
+      "tipoItem": "consumivel",
+      "cargasMax": 3,
+      "cargas": 3,
+      "usado": false,
+      "efeito": "trocar",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
+    "name": "Spray de Textura",
+    "type": "item",
+    "img": "icons/consumables/potions/potion-bottle-corked-purple.webp",
+    "system": {
+      "descricao": "Deixa superfícies e trilhos grudentos, deixando alvos rápidos mais lentos e fáceis de acertar.",
+      "categoria": "gambiarra",
+      "tipoItem": "consumivel",
+      "cargasMax": 2,
+      "cargas": 2,
+      "usado": false,
+      "efeito": "reduzir",
+      "corrompido": false,
+      "corrupcoes": [],
+      "sourceId": ""
+    }
+  },
+  {
     "name": "Terminal Fantasma",
     "type": "item",
-    "img": "icons/tools/misc/toolbox.webp",
+    "img": "icons/commodities/tech/console-blue.webp",
     "system": {
-      "descricao": "Um terminal que aparece no ar por alguns segundos. Ele não faz milagres, mas registra que você ‘hackeou o Nó’.",
+      "descricao": "Um terminal que aparece no ar por alguns segundos. Não faz milagres, mas registra que você ‘hackeou o Nó’.",
       "categoria": "direcao",
       "tipoItem": "reliquia",
       "cargasMax": 1,
@@ -53,9 +240,9 @@
   {
     "name": "Pulseira de Modo Alternativo",
     "type": "item",
-    "img": "icons/tools/misc/toolbox.webp",
+    "img": "icons/equipment/wrist/bracer-glowing-blue.webp",
     "system": {
-      "descricao": "Ela não te deixa mais forte. Ela só muda ‘por onde’ você tenta — registrando que você trocou o atributo do desafio.",
+      "descricao": "Não te deixa mais forte, mas muda ‘por onde’ você tenta — registrando que você trocou o atributo do desafio.",
       "categoria": "direcao",
       "tipoItem": "consumivel",
       "cargasMax": 2,

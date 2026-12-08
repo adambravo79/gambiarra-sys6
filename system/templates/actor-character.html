@@ -177,8 +177,14 @@
         </div>
 
         <div class="gambi-row-actions">
-          <button type="button" class="remove-item" data-item-id="{{it.id}}">🗑️</button>
+          {{#if (eq it.system.efeito "bug")}}
+            {{#unless it.system.usado}}
+              <button type="button" class="use-item-bug" data-item-id="{{it.id}}" title="Usar para suavizar ou anular um BUG">🐞</button>
+            {{/unless}}
+          {{/if}}
+          <button type="button" class="remove-item" data-item-id="{{it.id}}" title="Remover item">🗑️</button>
         </div>
+        
       </div>
       {{/each}}
 

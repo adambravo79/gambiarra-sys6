@@ -136,6 +136,7 @@ function getUsableItems(actor) {
   const all = actor?.items ?? [];
   return all
     .filter((i) => i.type === "item")
+    .filter((it) => normalizeEffectKey(it) !== "bug")
     .filter((it) => {
       const tipo = String(it.system?.tipoItem ?? "reliquia");
       if (tipo !== "consumivel") return true;

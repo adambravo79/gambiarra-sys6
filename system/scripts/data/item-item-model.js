@@ -16,7 +16,7 @@
 
 const CATEGORIAS = ["direcao", "gambiarra", "protecao", "estranho"];
 const TIPOS = ["reliquia", "consumivel"];
-const EFEITOS = ["reduzir", "roxo", "hackear", "trocar"];
+const EFEITOS = ["reduzir", "roxo", "bug", "hackear", "trocar"];
 
 function clampInt(n, min, max) {
   const v = Number(n);
@@ -46,9 +46,10 @@ function inferEfeitoFromLegacyTags(tags) {
   // chaves "shift-dificuldade"/"add-dado"/etc.
   const t = tags.map((x) => String(x ?? "").trim());
 
-  if (t.includes("roxo") || t.includes("dado") || t.includes("add-dado")) return "roxo";
+if (t.includes("roxo") || t.includes("dado") || t.includes("add-dado")) return "roxo";
+  if (t.includes("bug") || t.includes("suavizar-bug")) return "bug";
   if (t.includes("trocar") || t.includes("swap-atributo")) return "trocar";
-  if (t.includes("hackear") || t.includes("suavizar-bug")) return "hackear";
+  if (t.includes("hackear")) return "hackear";
   if (t.includes("reduzir") || t.includes("shift-dificuldade")) return "reduzir";
 
   return null;
@@ -198,6 +199,7 @@ export class GambiarraItemModel extends foundry.abstract.TypeDataModel {
     switch (this.efeito) {
       case "reduzir": return "➖ Reduzir dificuldade";
       case "roxo": return "🟣 +1 dado roxo";
+      case "bug": return "🐞 Suavizar/anular BUG";
       case "hackear": return "🪢 Hackear o Nó (registro)";
       case "trocar": return "🔁 Trocar atributo (registro)";
       default: return "➖ Reduzir dificuldade";

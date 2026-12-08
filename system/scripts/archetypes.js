@@ -27,9 +27,9 @@ export const ARCHETYPES = [
     itemInicial: "Terminal Fantasma",
     tagline: "“Espera… eu saquei!”",
   },
-  {
+{
     key: "lider",
-    nome: "O Líder",
+    nome: "A Líder",
     icon: "📣",
     attrs: { corpo: 1, mente: 1, coracao: 4 },
     descricao: "Une o grupo e inspira coragem quando tudo parece difícil.",

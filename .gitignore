@@ -42,3 +42,16 @@
 
 checklist.md
 dump*.txt
+
+# Pacotes de release e dumps locais
+*.zip
+dump_*.txt
+
+# Compêndios compilados (se optar por gerar no build no futuro)
+# system/packs/*
+
+# Sistema / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -57,6 +57,11 @@
         <input type="radio" name="system.efeito" value="trocar" {{#if (eq system.efeito "trocar")}}checked{{/if}} />
         🔁 Trocar atributo (registro)
       </label>
+      
+      <label class="checkbox">
+        <input type="radio" name="system.efeito" value="bug" {{#if (eq system.efeito "bug")}}checked{{/if}} />
+        🐞 Suavizar/anular BUG (reativo)
+      </label>
 
       <p class="hint">“Hackear o Nó” e “Trocar atributo” são informativos (UI + chat) por enquanto.</p>
     </div>

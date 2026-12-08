@@ -382,6 +382,71 @@ export class GambiarraActorSheet extends ActorSheet {
       this.actor._criarItemNoCompendioOuFicha?.();
     });
 
+    // ✅ usar item para suavizar/anular BUG (owner)
+    html.find(".use-item-bug").off("click").on("click", async (ev) => {
+      ev.preventDefault();
+      ev.stopPropagation();
+
+      if (!guardOwner()) return;
+
+      const itemId = ev.currentTarget?.dataset?.itemId;
+      if (!itemId) return;
+
+      const item = this.actor.items.get(itemId);
+      if (!item) return;
+
+      const isConsumivel = String(item.system?.tipoItem ?? "reliquia") === "consumivel";
+      const cargas = Number(item.system?.cargas ?? 0);
+      if (isConsumivel && (item.system?.usado || cargas <= 0)) {
+        ui.notifications.warn("Este item consumível já foi absorvido pelo Nó.");
+        return;
+      }
+
+      const ok = await gambiConfirm({
+        title: "🐞 Suavizar / Anular BUG",
+        hintHtml: isConsumivel
+          ? "Consome 1 carga do item e registra a reação no chat."
+          : "Relíquia permanente — registra a reação no chat.",
+        messageHtml: `<p>Usar <strong>${item.name}</strong> para suavizar ou anular o BUG atual?</p>`,
+      });
+      if (!ok) return;
+
+      await ChatMessage.create({
+        content: `
+          <div class="gambi-chat">
+            <div class="gambi-chat-head">
+              <h2>🐞 BUG Suavizado / Anulado</h2>
+              <span class="gambi-badge is-ok">🎒 Item do Nó</span>
+            </div>
+            <div class="gambi-sub">
+              <strong>${this.actor.name}</strong> usou <strong>${item.name}</strong> para suavizar ou anular as consequências do BUG!
+            </div>
+          </div>
+        `,
+      });
+
+      if (isConsumivel) {
+        const max = Math.max(1, Math.min(3, Math.trunc(Number(item.system?.cargasMax ?? 3))));
+        const novo = Math.max(0, Math.min(max, Math.trunc(cargas) - 1));
+        const virouUsado = novo === 0;
+
+        await item.update({
+          "system.cargas": novo,
+          "system.usado": virouUsado,
+          "system.descricao": String(item.system?.descricao ?? ""),
+          "system.tipoItem": "consumivel",
+          "system.cargasMax": max,
+          "system.efeito": String(item.system?.efeito ?? "bug"),
+        });
+
+        if (virouUsado) {
+          await ChatMessage.create({
+            content: `🪢 O Nó recebeu o item <strong>${item.name}</strong> e o absorveu na história.`,
+          });
+        }
+      }
+    });
+
     // ✅ remover item (owner) — padronizado
     html.find(".remove-item").off("click").on("click", async (ev) => {
       ev.preventDefault();

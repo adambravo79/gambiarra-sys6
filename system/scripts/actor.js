@@ -34,6 +34,7 @@ const ITEMS_PACK_IDS = [
 const ITEM_EFFECT_LABEL = {
   reduzir: "➖ Reduzir dificuldade",
   roxo: "🟣 +1 dado roxo",
+  bug: "🐞 Suavizar/anular BUG",
   hackear: "🪢 Hackear o Nó (registro)",
   trocar: "🔁 Trocar atributo (registro)"
 };
@@ -952,6 +953,14 @@ export class GambiarraActor extends Actor {
                 <span class="gambi-radio-sub">(registro)</span>
               </span>
             </label>
+
+            <label class="gambi-radio">
+              <input type="radio" name="efeito" value="bug" />
+              <span class="gambi-radio-text">
+                <span class="gambi-radio-title">🐞 Suavizar/anular BUG</span>
+                <span class="gambi-radio-sub">(reativo / ficha)</span>
+              </span>
+            </label>
           </div>
 
           <p class="hint gambi-effect-hint">
@@ -988,9 +997,9 @@ export class GambiarraActor extends Actor {
         ui.notifications.warn("Escreva uma descrição curta do item.");
         return null;
       }
-
-      const effSafe = ["reduzir", "roxo", "hackear", "trocar"].includes(efeito) ? efeito : "reduzir";
-
+      
+      const effSafe = ["reduzir", "roxo", "bug", "hackear", "trocar"].includes(efeito) ? efeito : "reduzir";
+      
       return {
         name: nome,
         type: "item",
