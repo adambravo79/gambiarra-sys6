@@ -2,6 +2,14 @@
 
 Todas as mudanças notáveis neste projeto serão documentadas aqui.
 
+## [0.7.3] GAMBIARRA.SYS6 - v0.7.3
+
+### Correções de Seed Automático e Ícones Nativos
+
+- **Seed automático unificado (`init.js`):** Consolidado o hook `ready` assíncrono para criar e popular automaticamente os 4 compêndios (*Poderes*, *Itens*, *Aventuras* e *Elenco*) ao iniciar um mundo novo como GM.
+- **Catálogo completo de 15 itens (`seed-compendiums.js`):** Priorizado o carregamento direto via `data/itens-no.json`, evitando que mundos novos herdem apenas os 4 itens legados do pack compilado antigo.
+- **Ícones nativos do Foundry VTT:** Substituídos caminhos de ícones externos (`.webp`) por SVGs nativos do core (`icons/svg/*.svg`), eliminando erros `404 Not Found` no console.
+
 ## [0.7.2] GAMBIARRA.SYS6 - v0.7.2
 
 ### Alinhamento Canônico, Itens Reativos a BUG e Aventura Pronta

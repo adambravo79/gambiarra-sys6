@@ -2,7 +2,7 @@
   {
     "name": "Bússola Estranha",
     "type": "item",
-    "img": "icons/tools/navigation/compass-brass-blue.webp",
+    "img": "icons/svg/compass.svg",
     "system": {
       "descricao": "Aponta para algo importante na cena ou no Nó, nunca para o norte.",
       "categoria": "direcao",
@@ -19,7 +19,7 @@
   {
     "name": "Mapa que Muda",
     "type": "item",
-    "img": "icons/sundries/scrolls/scroll-bound-blue-white.webp",
+    "img": "icons/svg/scroll.svg",
     "system": {
       "descricao": "Se reorganiza sozinho conforme as escolhas do grupo, revelando atalhos e setores do Circuito.",
       "categoria": "direcao",
@@ -36,7 +36,7 @@
   {
     "name": "Olho de Drone",
     "type": "item",
-    "img": "icons/commodities/tech/lens-blue.webp",
+    "img": "icons/svg/eye.svg",
     "system": {
       "descricao": "Uma lente flutuante que enxerga lugares inacessíveis, frestas e circuitos escondidos.",
       "categoria": "direcao",
@@ -53,7 +53,7 @@
   {
     "name": "Chave (Quase) Universal",
     "type": "item",
-    "img": "icons/sundries/misc/key-steel.webp",
+    "img": "icons/svg/key.svg",
     "system": {
       "descricao": "Abre quase tudo… mas nunca exatamente do jeito esperado.",
       "categoria": "gambiarra",
@@ -70,7 +70,7 @@
   {
     "name": "Fita de Pixel",
     "type": "item",
-    "img": "icons/tools/hand/roll-tape-grey.webp",
+    "img": "icons/svg/net.svg",
     "system": {
       "descricao": "Gruda, remenda ou estabiliza qualquer superfície ou objeto por alguns minutos.",
       "categoria": "gambiarra",
@@ -87,7 +87,7 @@
   {
     "name": "Kit de Conserto Improvisado",
     "type": "item",
-    "img": "icons/tools/misc/toolbox.webp",
+    "img": "icons/svg/item-bag.svg",
     "system": {
       "descricao": "Faz algo quebrado ou travado funcionar só dessa vez, mesmo que gere uma complicação depois.",
       "categoria": "gambiarra",
@@ -104,7 +104,7 @@
   {
     "name": "Capa de Dados",
     "type": "item",
-    "img": "icons/equipment/back/cloak-collared-blue.webp",
+    "img": "icons/svg/wing.svg",
     "system": {
       "descricao": "Reage a ameaças inesperadas, distorcendo pixels ao redor para proteger quem a veste.",
       "categoria": "protecao",
@@ -121,7 +121,7 @@
   {
     "name": "Escudo de Luz",
     "type": "item",
-    "img": "icons/equipment/shield/heater-crystal-blue.webp",
+    "img": "icons/svg/shield.svg",
     "system": {
       "descricao": "Uma tela brilhante que surge quando alguém protege outra pessoa, iluminando o caminho.",
       "categoria": "protecao",
@@ -138,7 +138,7 @@
   {
     "name": "Botas Magnéticas",
     "type": "item",
-    "img": "icons/equipment/feet/boots-armored-steel.webp",
+    "img": "icons/svg/anchor.svg",
     "system": {
       "descricao": "Impedem quedas e permitem caminhar firme em plataformas instáveis ou superfícies estranhas.",
       "categoria": "protecao",
@@ -155,7 +155,7 @@
   {
     "name": "Frasco Vazio",
     "type": "item",
-    "img": "icons/consumables/potions/bottle-round-empty-glass.webp",
+    "img": "icons/svg/potion.svg",
     "system": {
       "descricao": "Pode guardar qualquer coisa… sons, luzes, estática ou até uma ideia solta no ar.",
       "categoria": "estranho",
@@ -172,7 +172,7 @@
   {
     "name": "Relógio Parado",
     "type": "item",
-    "img": "icons/sundries/misc/watch-pocket-gold.webp",
+    "img": "icons/svg/clockwork.svg",
     "system": {
       "descricao": "Os ponteiros não andam, mas vibram e reagem sempre que o tempo ou um loop se comporta mal.",
       "categoria": "estranho",
@@ -189,7 +189,7 @@
   {
     "name": "Caixa que Sussurra",
     "type": "item",
-    "img": "icons/containers/boxes/box-ornate-wood-gold.webp",
+    "img": "icons/svg/chest.svg",
     "system": {
       "descricao": "Dá dicas confusas em voz baixa quando aberta, mas nunca mente.",
       "categoria": "estranho",
@@ -206,7 +206,7 @@
   {
     "name": "Spray de Textura",
     "type": "item",
-    "img": "icons/consumables/potions/potion-bottle-corked-purple.webp",
+    "img": "icons/svg/acid.svg",
     "system": {
       "descricao": "Deixa superfícies e trilhos grudentos, deixando alvos rápidos mais lentos e fáceis de acertar.",
       "categoria": "gambiarra",
@@ -223,7 +223,7 @@
   {
     "name": "Terminal Fantasma",
     "type": "item",
-    "img": "icons/commodities/tech/console-blue.webp",
+    "img": "icons/svg/aura.svg",
     "system": {
       "descricao": "Um terminal que aparece no ar por alguns segundos. Não faz milagres, mas registra que você ‘hackeou o Nó’.",
       "categoria": "direcao",
@@ -240,7 +240,7 @@
   {
     "name": "Pulseira de Modo Alternativo",
     "type": "item",
-    "img": "icons/equipment/wrist/bracer-glowing-blue.webp",
+    "img": "icons/svg/regen.svg",
     "system": {
       "descricao": "Não te deixa mais forte, mas muda ‘por onde’ você tenta — registrando que você trocou o atributo do desafio.",
       "categoria": "direcao",

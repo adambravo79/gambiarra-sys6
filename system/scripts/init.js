@@ -134,16 +134,18 @@ Hooks.once("init", () => {
 });
 
 Hooks.once("ready", async () => {
-  // seeds só GM
+  // 1. Seeds automáticos (somente GM)
   if (game.user.isGM) {
-    await seedWorldFromSystemPackIfEmpty();
-    await seedWorldItemsFromSystemPackIfEmpty();
-    await seedWorldAdventureIfEmpty();
+    try {
+      await seedWorldFromSystemPackIfEmpty();
+      await seedWorldItemsFromSystemPackIfEmpty();
+      await seedWorldAdventureIfEmpty();
+    } catch (e) {
+      console.error("GAMBIARRA.SYS6 | Erro ao executar seeds automáticos:", e);
+    }
   }
-});
 
-Hooks.once("ready", () => {
-  // Intercepta o clique do botão "Criar Ator" ANTES do Foundry (capture=true)
+  // 2. Intercepta o clique do botão "Criar Ator" ANTES do Foundry (capture=true)
   const handler = (ev) => {
     const btn = ev.target?.closest?.(
       '.sidebar-tab[data-tab="actors"] button.create-document, ' +
@@ -151,19 +153,14 @@ Hooks.once("ready", () => {
     );
     if (!btn) return;
 
-    // Só quando o Actors sidebar está ativo (evita pegar em outros lugares)
     const actorsTab = document.querySelector('.sidebar-tab[data-tab="actors"]');
     if (!actorsTab?.classList?.contains("active")) return;
-
-    // permissão
     if (!game.user?.can?.("ACTOR_CREATE")) return;
 
-    // mata o listener do core
     ev.preventDefault();
     ev.stopPropagation();
     ev.stopImmediatePropagation();
 
-    // abre sua galeria
     try {
       openArchetypeCreateDialog();
     } catch (e) {
@@ -172,10 +169,9 @@ Hooks.once("ready", () => {
     }
   };
 
-  // registra 1 vez só
   if (!window.__gambiActorCreateIntercept) {
     window.__gambiActorCreateIntercept = true;
-    document.addEventListener("click", handler, true); // CAPTURE = true
+    document.addEventListener("click", handler, true);
     console.log("GAMBIARRA | Intercept (capture) do Criar Ator ativo");
   }
 });

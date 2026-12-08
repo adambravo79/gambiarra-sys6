@@ -1003,7 +1003,7 @@ export class GambiarraActor extends Actor {
       return {
         name: nome,
         type: "item",
-        img: "icons/tools/misc/toolbox.webp",
+        img: "icons/svg/item-bag.svg",
         system: {
           categoria,
           tipoItem,
