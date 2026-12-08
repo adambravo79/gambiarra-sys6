@@ -2,7 +2,7 @@
 
 Todas as mudanças notáveis neste projeto serão documentadas aqui.
 
-## [0.7.4] GAMBIARRA.SYS6 - v0.7.4
+## [0.7.5] GAMBIARRA.SYS6 - v0.7.5
 
 ### Remoção de Arquivo Legado (`itens.js`) e URLs Estáveis (`latest`)
 

@@ -18,7 +18,7 @@ e consequências emocionais, ambientado no **Nó / Circuito**.
 
 ## 📦 Versão atual
 
-### **v0.7.4 - Fonte Única em JSON, Itens Reativos a BUG & Aventura Pronta**
+### **v0.7.5 - Fonte Única em JSON, Itens Reativos a BUG & Aventura Pronta**
 
 > O sistema agora **sabe quem o personagem é**, reage aos **BUGs** com itens  
 > e já vem com uma **aventura completa pronta para jogar**.

@@ -34,7 +34,7 @@
     "Item": { "item": {}, "poder": {} }
   },
   
-"version": "0.7.4",
+"version": "0.7.5",
   "manifest": "https://github.com/adambravo79/gambiarra-sys6/releases/latest/download/system.json",
   "download": "https://github.com/adambravo79/gambiarra-sys6/releases/latest/download/gambiarra-sys6-system.zip"
 }
