@@ -2,7 +2,40 @@
 
 Todas as mudanças notáveis neste projeto serão documentadas aqui.
 
+## [0.7.2] GAMBIARRA.SYS6 - v0.7.2
+
+### Alinhamento Canônico, Itens Reativos a BUG e Aventura Pronta
+
+Esta release fecha o ciclo de paridade mecânica com o manual do **GAMBIARRA.SYS6**, adiciona conteúdo jogável pronto para mesa e automatiza o empacotamento de releases.
+
+---
+
+### 🎒 Itens do Nó & Reação a BUG (5º Efeito)
+
+- Adicionado o 5º efeito travado de item: **🐞 Suavizar/anular BUG** (reativo).
+- Itens com efeito `bug` exibem um botão dedicado **🐞** diretamente na linha do item na ficha do personagem (ficando ocultos no dropdown pré-rolagem de *Rolar Desafio*).
+- Ao acionar **🐞**, o sistema pede confirmação, publica o card narrativo no chat e consome 1 carga se o item for consumível (absorvendo pelo Nó ao zerar).
+- Catálogo base (`itens-no.json`) expandido de 4 para **15 itens**, cobrindo todas as categorias (*Direção*, *Gambiarra*, *Proteção*, *Estranho*) e o *Spray de Textura*.
+
+### 📖 Aventura Pronta & Elenco (Seed Automático)
+
+- Novo seed automático ao iniciar o mundo como GM:
+  - **📖 Aventuras do Nó (`world.gambiarra-aventuras`):** Diário completo da aventura introdutória *O Parque dos Pixels Perdidos* dividida em 5 páginas navegáveis.
+  - **🎭 Elenco & Entidades (`world.gambiarra-elenco`):** 4 personagens pré-prontos (*Léo*, *Bia*, *Maya* e *Theo*) e 3 Entidades do Nó (*A Pessoa Estranha*, *Criatura de Erro* e *Sentinela de Observação*).
+
+### 🧩 Arquétipos & Persistência (Foundry V12)
+
+- Corrigido o `GambiarraCharacterModel` (`TypeDataModel`) para persistir todos os metadados pedagógicos do arquétipo (`arquetipoTagline`, `arquetipoItemInicial`, `arquetipoComoAjuda`, `arquetipoQuandoBrilha`, `arquetipoPoderSugerido`), com migração automática (`migrateData`) para fichas criadas em versões anteriores.
+- Padronizado o nome canônico **A Líder** e sincronizado `system/data/arquetipos.json` com `scripts/archetypes.js`.
+- Atualizada a ficha de NPC (`actor-npc.html`) para refletir `system.threat` e `system.description`.
+
+### ⚙️ Infraestrutura & Higiene
+
+- Corrigido o link de download do manifesto em `system.json` (`github.com`).
+- Adicionado workflow de **GitHub Actions** para criar tag e publicar o `.zip` de release automaticamente ao atualizar a versão em `system/system.json` na `main`.
+
 ## [0.7.1] GAMBIARRA.SYS6 - v0.7.0  
+
 ### Ajustes para consistência visual
 
 - Padronização de dialogs do sistema
@@ -16,6 +49,7 @@ Interfaces e componentes mantêm o padrão de “pílulas / cards”, com melhor
 - Ajustes finos para manter o padrão visual sem “quebras” entre telas.
 
 ## [0.7.0] GAMBIARRA.SYS6 - v0.7.0  
+
 ### Identidade do Nó: Arquétipos, Nova Ficha e Itens Narrativos
 
 > O sistema agora **sabe quem o personagem é**.  
@@ -38,6 +72,7 @@ Implementada a **Galeria oficial com 10 arquétipos fixos**, cada um definindo:
 - **Tagline identitária**
 
 ### Comportamento sistêmico
+
 - Ao criar personagem:
   - Atributos nascem **travados**
   - Somente o GM pode liberar via **Modo Livre**
@@ -53,6 +88,7 @@ Implementada a **Galeria oficial com 10 arquétipos fixos**, cada um definindo:
 A ficha foi redesenhada para expressar **identidade antes de mecânica**.
 
 ### Header com 2 pills
+
 - **Pill esquerda:**
   - Imagem do personagem
   - Nome editável
@@ -65,6 +101,7 @@ A ficha foi redesenhada para expressar **identidade antes de mecânica**.
   - **Tagline completa (quebra linha, sem corte)**
 
 Removido:
+
 - Repetição de arquétipo em múltiplos lugares
 - Textos redundantes
 - Hint excessivo
@@ -81,6 +118,7 @@ Agora:
   - Mínimo = **1 em cada**
 
 ### Barra de validação (Sumbar)
+
 - Verde quando válida
 - Vermelha quando inválida
 - **Só aparece para GM em Modo Livre**
@@ -95,6 +133,7 @@ Poderes agora seguem estritamente o livro:
 > Poder Gambiarra é resposta do Nó, não escolha do jogador.
 
 ### Mudança de UX
+
 - Botões de poder **só aparecem para GM**:
   - Escolher Poder
   - Sortear Poder
@@ -104,6 +143,7 @@ Poderes agora seguem estritamente o livro:
   - Não têm UI de escolha mecânica
 
 Resultado:
+
 - Sem build
 - Sem otimização
 - Poder vira **evento narrativo**, não recurso.
@@ -115,16 +155,19 @@ Resultado:
 Sistema de Itens alinhado 1:1 com o livro:
 
 ### Tipos
-- 🔹 Relíquia — permanente
-- 🔸 Consumível — com cargas (1–3)
+
+- 🔹 Relíquia - permanente
+- 🔸 Consumível - com cargas (1–3)
 
 ### Categorias
+
 - Direção
 - Gambiarra
 - Proteção
 - Estranho
 
 ### Comportamento
+
 - Itens não dão bônus fixos
 - Interagem com:
   - dificuldade
@@ -132,6 +175,7 @@ Sistema de Itens alinhado 1:1 com o livro:
   - narrativa
 
 ### Consumíveis
+
 - Quando chegam a 0:
   - Marcados como usados
   - **Visual hachurado**
@@ -149,9 +193,11 @@ Seed automático e resiliente:
   - 🎒 world.gambiarra-itens
 
 Fluxo:
+
 - Pack do sistema → World pack → JSON
 
 Inclui:
+
 - Reset completo via JSON
 - Validação de dados
 - Prevenção de duplicados
@@ -190,6 +236,7 @@ Consolidado o design system do projeto:
   - item.css
 
 Removido:
+
 - hacks de layout
 - inline styles
 - inconsistências visuais
@@ -233,6 +280,7 @@ A v0.6.3 é a release onde a ficha do personagem se torna
 A ficha foi redesenhada como **interface de jogo**, não mais como tela técnica.
 
 ### Header inteligente
+
 - Nome + token integrados.
 - Arquétipo exibido com ícone.
 - **Modo Livre (GM)** para destravar atributos.
@@ -241,6 +289,7 @@ A ficha foi redesenhada como **interface de jogo**, não mais como tela técnica
   - “Atributos travados”
 
 ### Atributos como UI de jogo
+
 - Cards visuais para:
   - 💪 Corpo  
   - 🧠 Mente  
@@ -255,7 +304,9 @@ A ficha foi redesenhada como **interface de jogo**, não mais como tela técnica
 ## ⚡ Poderes Gambiarra (UX narrativa)
 
 ### Visual unificado
+
 Cada poder agora aparece como **pill narrativa**:
+
 - Nome do Poder
 - Categoria: descrição completa que quebra automaticamente
 - Categoria em negrito.
@@ -265,6 +316,7 @@ Cada poder agora aparece como **pill narrativa**:
   - 🔁 substituir
 
 ### Criação de Poder (em mesa)
+
 Novo fluxo visual:
 
 - Interface no mesmo estilo da ficha.
@@ -280,6 +332,7 @@ Novo fluxo visual:
 ## 🎒 Itens do Nó (ficha viva)
 
 ### Visual inteligente
+
 Itens agora são **entidades visuais do estado do personagem**:
 
 - Nome + descrição quebrável.
@@ -289,6 +342,7 @@ Itens agora são **entidades visuais do estado do personagem**:
 - Ações sempre visíveis.
 
 ### Ícone de carga dinâmico
+
 Consumíveis agora mostram:
 
 - 🔋 quando ainda tem carga  
@@ -312,6 +366,7 @@ Todos os diálogos agora seguem o mesmo padrão:
 - Focus ring limpo (sem borda estranha).
 
 Isso inclui:
+
 - Criar Poder
 - Criar Item
 - Escolher Poder
@@ -323,16 +378,19 @@ Isso inclui:
 ## 🧠 Arquitetura interna
 
 ### Separação real de camadas
+
 - HTML só descreve estrutura.
 - CSS só cuida de layout.
 - JS só cuida de lógica.
 
 Removido:
+
 - inline styles
 - hacks de layout
 - estilos duplicados.
 
 Agora existe:
+
 - `power.css`
 - `item.css`
 - `actor.css`
@@ -371,7 +429,7 @@ Essa é a versão onde o GAMBIARRA deixa de ser
 “um sistema no Foundry”  
 e vira **um jogo com identidade própria**.
 
-## [0.6.2] GAMBIARRA.SYS6 - v0.6.2 
+## [0.6.2] GAMBIARRA.SYS6 - v0.6.2
 
 Itens do Nó atuando nas rolagens
 
@@ -463,6 +521,7 @@ A partir da v0.6.2, o sistema possui:
 - loop completo: **criar → usar → consumir → consequência**.
 
 ## [0.6.1] Itens do Nó vivos + Seed automático
+
 23/01/2026
 
 Primeira versão realmente “plug and play” do sistema.
@@ -472,61 +531,61 @@ Primeira versão realmente “plug and play” do sistema.
 #### Itens do Nó
 
 - Sistema completo de Itens do Nó:
-    - Relíquias (persistentes)
-    - Consumíveis (com cargas 1–3)
+  - Relíquias (persistentes)
+  - Consumíveis (com cargas 1–3)
 
 - Itens podem:
-    - Ser usados na cena
-    - Reagir a BUGs
-    - Ser consumidos (com “O Nó recebeu…” automático)
+  - Ser usados na cena
+  - Reagir a BUGs
+  - Ser consumidos (com “O Nó recebeu…” automático)
 
 - Indicador visual de:
-    - Tipo (🔹 Relíquia / 🔸 Consumível)
-    - Cargas (🔋 2/3 etc)
-    - Estado usado (riscado + hachura)
+  - Tipo (🔹 Relíquia / 🔸 Consumível)
+  - Cargas (🔋 2/3 etc)
+  - Estado usado (riscado + hachura)
 
 #### Criação e Compêndio
 
 - Diálogo de criação de item em mesa:
-    - Tipo (relíquia/consumível)
-    - Cargas (dropdown 1–3)
-    - Categoria
-    - Reação a BUG
-    - Efeitos possíveis
+  - Tipo (relíquia/consumível)
+  - Cargas (dropdown 1–3)
+  - Categoria
+  - Reação a BUG
+  - Efeitos possíveis
 
 - Itens podem ser:
-    - Criados direto na ficha
-    - Salvos no compêndio do mundo
-    - Ou ambos
+  - Criados direto na ficha
+  - Salvos no compêndio do mundo
+  - Ou ambos
 
 #### Seed automático
 
 - Ao abrir um mundo como GM:
-    - Cria automaticamente:
-        - world.gambiarra-poderes
-        - world.gambiarra-itens
-    - Se estiverem vazios:
-        - Copia do pack do sistema
-        - Ou cai para JSON (data/*.json)
+  - Cria automaticamente:
+    - world.gambiarra-poderes
+    - world.gambiarra-itens
+  - Se estiverem vazios:
+    - Copia do pack do sistema
+    - Ou cai para JSON (data/*.json)
 - Sistema agora é zero setup manual.
 
 #### Permissões
 
 - Jogadores (donos da ficha) podem:
-    - Usar itens
-    - Usar no BUG
-    - Adicionar itens do compêndio
+  - Usar itens
+  - Usar no BUG
+  - Adicionar itens do compêndio
 - Remover item:
-    - Só se for dono da ficha
-    - Caso contrário: toast explicativo
+  - Só se for dono da ficha
+  - Caso contrário: toast explicativo
 
 ### Modelos de Dados
 
 - Novo ```GambiarraItemModel```:
-    - cargasMax (1–3)
-    - clamp automático de cargas
-    - coerência relíquia vs consumível
-    - consumível nunca nasce “sem carga”
+  - cargasMax (1–3)
+  - clamp automático de cargas
+  - coerência relíquia vs consumível
+  - consumível nunca nasce “sem carga”
 
 ### UI / UX
 
@@ -537,10 +596,11 @@ Primeira versão realmente “plug and play” do sistema.
 - Diálogos mais robustos (sem dependência de DOM hack)
 
 ### Infraestrutura
+
 - Novo pack oficial do sistema:
-    - ```gambiarra-sys6.gambiarra-itens```
+  - ```gambiarra-sys6.gambiarra-itens```
 - Seed resiliente:
-    - Pack do sistema → World pack → JSON
+  - Pack do sistema → World pack → JSON
 - Compatível com Foundry V12+
 
 ### Marco técnico desta versão
@@ -610,14 +670,18 @@ permitir ações impossíveis
 criar complicações interessantes
 
 ---
+
 ## [V0.5.1]
+
 Poderes Gambiarra funcionais com compêndio novamente.
 
 ## [V0.5]
+
 Integrado aos dados 3D do Dice So Nice!
 Poderes Gambiarra funcionais com compêndio
 
 ---
+
 ## [V0.4]
 
 Versão estável com atributos e rolagens na forma mais correta.

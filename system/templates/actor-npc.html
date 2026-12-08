@@ -1,51 +1,36 @@
-{{!-- templates/actor-npc.html v0.6.3c
-  Objetivo: ficha mínima para NPCs.
-  Mantém consistência visual e evita “template vazio” quebrar sheet.
---}}
+{{!-- templates/actor-npc.html v0.7.3 --}}
 <form class="gambiarra-sheet" autocomplete="off">
-  <header class="gambi-header">
-    <div class="gambi-token-wrap">
-      <img class="gambi-token-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" />
-    </div>
-
-    <div class="gambi-name-wrap">
-      <input class="gambi-name" name="name" type="text" value="{{actor.name}}" placeholder="Nome do NPC" />
-      <div class="gambi-subline">
-        <span class="hint">NPC — ficha simples.</span>
+  <header class="gambi-header-v3">
+    <section class="gambi-pill gambi-pill-left">
+      <div class="gambi-pill-grid-left">
+        <div class="gambi-token-wrap gambi-pill-token">
+          <img class="gambi-token-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" />
+        </div>
+        <div class="gambi-pill-name">
+          <input class="gambi-name" name="name" type="text" value="{{actor.name}}" placeholder="Nome da Entidade" />
+        </div>
+        <div class="gambi-pill-subline">
+          <span class="hint">👾 Entidade / Ameaça do Nó</span>
+        </div>
       </div>
-    </div>
+    </section>
 
-    <div class="gambi-arch-wrap">
-      <div class="gambi-arch-icon">
-        <span class="gambi-arch-emoji">👾</span>
+    <section class="gambi-pill gambi-pill-right">
+      <div class="form-group" style="margin:0;">
+        <label>Nível de Ameaça Típico</label>
+        <select name="system.threat">
+          <option value="normal" {{#if (eq system.threat "normal")}}selected{{/if}}>Normal (4+)</option>
+          <option value="complexo" {{#if (eq system.threat "complexo")}}selected{{/if}}>Complexo (2× 4+)</option>
+          <option value="bug" {{#if (eq system.threat "bug")}}selected{{/if}}>BUG Leve (5+)</option>
+          <option value="epico" {{#if (eq system.threat "epico")}}selected{{/if}}>Épico (2× 5+)</option>
+          <option value="impossivel" {{#if (eq system.threat "impossivel")}}selected{{/if}}>Impossível (3× 6)</option>
+        </select>
       </div>
-    </div>
+    </section>
   </header>
 
-  <section class="attributes">
-    <h2 class="section-title">Atributos</h2>
-
-    <div class="attribute corpo">
-      <span class="attribute-label">💪 Corpo</span>
-      <input class="attribute-value" type="number" name="system.attributes.corpo.value"
-        value="{{system.attributes.corpo.value}}" min="0" />
-    </div>
-
-    <div class="attribute mente">
-      <span class="attribute-label">🧠 Mente</span>
-      <input class="attribute-value" type="number" name="system.attributes.mente.value"
-        value="{{system.attributes.mente.value}}" min="0" />
-    </div>
-
-    <div class="attribute coracao">
-      <span class="attribute-label">❤️ Coração</span>
-      <input class="attribute-value" type="number" name="system.attributes.coracao.value"
-        value="{{system.attributes.coracao.value}}" min="0" />
-    </div>
-  </section>
-
-  <section class="section roll-section roll-only">
-    <button type="button" class="roll-desafio">🎲 Rolar Desafio</button>
-    <p class="hint">NPC usa as mesmas regras de rolagem do personagem.</p>
+  <section class="gambi-powers">
+    <h2 class="gambi-section-title">Comportamento & Como Lidar</h2>
+    <textarea name="system.description" rows="6" placeholder="O que está errado no Nó e como o grupo pode resolver...">{{system.description}}</textarea>
   </section>
 </form>

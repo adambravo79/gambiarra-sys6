@@ -15,6 +15,7 @@ import { GambiarraPoderModel } from "./data/item-poder-model.js";
 import {
   seedWorldFromSystemPackIfEmpty,
   seedWorldItemsFromSystemPackIfEmpty,
+  seedWorldAdventureIfEmpty,
 } from "./seed-compendiums.js";
 
 import { ARCHETYPES, applyArchetypeToSystem, getArchetype } from "./archetypes.js";
@@ -137,6 +138,7 @@ Hooks.once("ready", async () => {
   if (game.user.isGM) {
     await seedWorldFromSystemPackIfEmpty();
     await seedWorldItemsFromSystemPackIfEmpty();
+    await seedWorldAdventureIfEmpty();
   }
 });
 

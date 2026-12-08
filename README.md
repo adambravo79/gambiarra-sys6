@@ -9,22 +9,18 @@ e consequências emocionais, ambientado no **Nó / Circuito**.
 
 ---
 
-“Ao iniciar o mundo pela primeira vez como GM, o sistema cria automaticamente  
-os compêndios ⚡ Poderes Gambiarra e 🎒 Itens do Nó, importando todo o conteúdo inicial.”
+> Ao iniciar o mundo pela primeira vez como GM, o sistema cria automaticamente  
+> os compêndios **⚡ Poderes Gambiarra**, **🎒 Itens do Nó**, **📖 Aventuras do Nó**  
+> e **🎭 Elenco & Entidades**, importando todo o conteúdo inicial sem setup manual.
 
 ---
 
 ## 📦 Versão atual
 
-## **v0.7.1 - Identidade do Nó & Ficha Pedagógica**
+### **v0.7.2 - Alinhamento Canônico, Itens Reativos & Aventura Pronta**
 
-> O sistema agora **sabe quem o personagem é**.  
-> Não só o que ele faz.
-
-A v0.7.1 consolida a identidade do GAMBIARRA:  
-arquétipos canônicos, ficha viva e narrativa emergente como centro da experiência.
-
-Ajustes visuais apenas.
+> O sistema agora **sabe quem o personagem é**, reage aos **BUGs** com itens  
+> e já vem com uma **aventura completa pronta para jogar**.
 
 ---
 
@@ -32,173 +28,103 @@ Ajustes visuais apenas.
 
 O sistema possui **10 arquétipos fixos oficiais**, que definem a identidade de cada personagem:
 
-- A Atleta  
-- A Gênio  
-- A Líder  
-- A Equilibrada  
-- A Exploradora  
-- A Guardiã  
-- A Inventora  
-- A Investigadora  
-- A Amiga  
-- A Diplomata  
+- A Atleta (4 / 1 / 1)
+- A Gênio (1 / 4 / 1)
+- A Líder (1 / 1 / 4)
+- A Equilibrada (2 / 2 / 2)
+- A Exploradora (3 / 2 / 1)
+- A Guardiã (3 / 1 / 2)
+- A Inventora (2 / 3 / 1)
+- A Investigadora (1 / 3 / 2)
+- A Amiga (2 / 1 / 3)
+- A Diplomata (1 / 2 / 3)
 
 Cada arquétipo define:
 
-- valores base de **Corpo / Mente / Coração**
-- descrição narrativa
-- como ajuda o grupo
-- quando brilha
-- poder sugerido
+- valores base de **Corpo / Mente / Coração** (soma sempre = 6, mínimo 1)
+- descrição narrativa, como ajuda o grupo e quando brilha
+- poder sugerido e **item inicial**
 - **tagline identitária**
 
 ### Comportamento pedagógico
 
 - Atributos começam **travados**
 - Somente o GM pode liberar via **Modo Livre**
-- Ao desligar:
-  - a ficha volta automaticamente para o arquétipo
-- Jogadores não fazem build:
-  - o arquétipo é a mecânica.
-
-> O personagem nasce de uma **identidade**, não de uma otimização.
+- Ao desligar o Modo Livre, a ficha volta automaticamente para os valores do arquétipo
+- Jogadores não fazem *build*: o arquétipo é a identidade mecânica
 
 ---
 
-## 🧾 Ficha Viva (interface de jogo)
+## 🧾 Ficha Viva & Entidades do Nó
 
-A ficha não é mais um formulário técnico.  
-Ela é um **objeto narrativo ativo**.
+### Ficha de Personagem
 
-### Header em dois pills
+- **Header em dois pills:** imagem, nome editável, cadeado de estado e Modo Livre (GM) à esquerda; ícone, nome do arquétipo e tagline completa à direita.
+- **Atributos visuais:** cards para 💪 Corpo, 🧠 Mente e ❤️ Coração, com barra de validação visível apenas para o GM em Modo Livre.
 
-**Pill esquerda**
-- Imagem do personagem  
-- Nome editável  
-- Cadeado de estado  
-- Toggle Modo Livre (GM)
+### Ficha de Entidade do Nó (NPC)
 
-**Pill direita**
-- Ícone do arquétipo  
-- Nome do arquétipo  
-- Tagline completa (sem corte)
-
-### Atributos visuais
-
-- Cards para:
-  - 💪 Corpo  
-  - 🧠 Mente  
-  - ❤️ Coração  
-- Soma obrigatória = **6**
-- Barra de validação:
-  - só aparece para GM
-  - nunca aparece para jogadores
+- Ficha enxuta focada em narrativa, com seletor de **Nível de Ameaça Típico** e bloco de **Comportamento & Como Lidar**.
 
 ---
 
 ## ⚡ Poderes Gambiarra
 
-Poder Gambiarra é **resposta do Nó**, não escolha do jogador.
+Poder Gambiarra é **resposta do Nó**, não escolha mecânica do jogador.
 
-- Surgem durante a história.
+- Surgem durante a história em momentos de tensão emocional.
 - Máximo: **2 por personagem**.
-- Sempre exibem:
-  - nome
-  - categoria
-  - descrição narrativa
-
-### Prerrogativa do GM
-
-Somente o GM vê os botões de:
-
-- Escolher Poder  
-- Sortear Poder  
-- Criar Poder  
-
-Jogadores:
-- apenas recebem poderes
-- nunca escolhem mecanicamente
-
-> Poder não é recurso.  
-> É **evento narrativo**.
+- Apenas o GM vê os controles de **Escolher Poder**, **Sortear Poder** e **Criar Poder (em mesa)**.
 
 ---
 
 ## 🎒 Itens do Nó
 
-Itens são **extensões narrativas das escolhas do grupo**.
+Itens são **extensões narrativas das escolhas do grupo**. Cada item possui **1 efeito travado**:
 
-Cada item possui **1 efeito travado**:
-
-- ➖ Reduzir dificuldade  
-- 🟣 +1 dado roxo  
-- 🪢 Hackear o Nó (registro narrativo)  
-- 🔁 Trocar atributo do desafio (registro narrativo)  
+- ➖ **Reduzir dificuldade** *(mecânico - aplicado antes da rolagem)*
+- 🟣 **+1 dado roxo** *(mecânico - somado automaticamente no Rolar Desafio)*
+- 🐞 **Suavizar/anular BUG** *(reativo - acionado pelo botão `🐞` na ficha após um BUG)*
+- 🪢 **Hackear o Nó** *(registro narrativo no chat)*
+- 🔁 **Trocar atributo do desafio** *(registro narrativo no chat)*
 
 ### Tipos
 
-- 🔸 **Consumível** - 1–3 cargas, é absorvido ao zerar.  
-- 🔹 **Relíquia** - permanente, acompanha o personagem.  
-
-### Comportamento
-
-Os itens:
-
-- aparecem no **Rolar Desafio**
-- afetam a rolagem automaticamente
-- são registrados no chat
-- exibem estado visual:
-  - 🔋 com carga
-  - 🪫 zerado
-- quando zeram:
-  - ficam hachurados
-  - são considerados “absorvidos pelo Nó”
-
-> Itens não dão bônus.  
-> Itens **mudam o contexto da história**.
+- 🔸 **Consumível:** 1–3 cargas (🔋 / 🪫); fica hachurado e é absorvido pelo Nó no chat ao zerar.
+- 🔹 **Relíquia:** permanente, acompanha o personagem.
 
 ---
 
 ## 🎲 Sistema de Rolagem
 
-- Base: **d6**
-- Atributos:
-  - Corpo
-  - Mente
-  - Coração
-- Dados roxos:
-  - bônus narrativos
-  - vindos de itens ou ideias muito boas
-- Resultados:
-  - ✨ Sucesso
-  - 🌟 Sucesso Forte
-  - 🐞 BUG
-
-BUG nunca trava a história:  
-ele **cria novos problemas interessantes**.
+- Base: **d6** (pool igual ao atributo utilizado)
+- **Dados roxos:** bônus narrativos vindos de itens ou boas ideias
+- **Resultados:**
+  - ✨ **Sucesso** (atinge os sucessos exigidos)
+  - 🌟 **Sucesso Forte** (supera os sucessos exigidos)
+  - 🐞 **BUG** (não atinge o mínimo - cria uma nova complicação narrativa, nunca trava a história)
 
 ---
 
-## 🧠 Filosofia do Sistema
+## 📖 Conteúdo Pronto para Jogar
 
-- Criatividade > regras
-- Falha nunca bloqueia a história
-- Poder surge da tensão emocional
-- BUG cria problemas, não punições
-- Jogar é cooperar
-- Sistema ensina a pensar narrativamente
-- Não existe otimização
-- Não existe build
-- Existe identidade + escolhas
+Ao criar um mundo com o sistema, o GM recebe automaticamente nos compêndios:
+
+- **40 Poderes Gambiarra** catalogados em 5 categorias
+- **15 Itens do Nó** (incluindo relíquias, consumíveis e itens estranhos)
+- **Aventura Pronta:** *O Parque dos Pixels Perdidos* (5 páginas estruturadas para sessão de 60–90 min)
+- **Elenco & Entidades:** 4 personagens pré-prontos e 3 entidades (*A Pessoa Estranha*, *Criatura de Erro* e *Sentinela de Observação*)
 
 ---
 
-## 🛠️ Compatibilidade
+## 🛠️ Instalação & Compatibilidade
 
-- Foundry VTT v12+  
-- Dice So Nice (recomendado)
+- **Foundry VTT:** v12+
+- **Módulo recomendado:** *Dice So Nice!* (cores personalizadas por atributo e dado roxo)
+- **Manifest URL:**
 
----
+  ```text
+  [https://raw.githubusercontent.com/adambravo79/gambiarra-sys6/main/system/system.json](https://raw.githubusercontent.com/adambravo79/gambiarra-sys6/main/system/system.json)
 
 ## 📜 Licença
 

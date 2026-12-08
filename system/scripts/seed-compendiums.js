@@ -365,3 +365,63 @@ export async function resetWorldItemsPackFromJson() {
     `🧹 Reset: ${json.length} itens recriados no compêndio do mundo.`,
   );
 }
+
+/* =========================================================
+ * AVENTURA PRONTA (Journals & Elenco)
+ * ========================================================= */
+
+const WORLD_ADVENTURE_PACK = "world.gambiarra-aventuras";
+const WORLD_CAST_PACK = "world.gambiarra-elenco";
+const ADVENTURE_JSON_PATH = "data/aventura-parque.json";
+
+async function ensureWorldAdventurePacks() {
+  if (!game.user.isGM) return {};
+
+  let advPack = game.packs.get(WORLD_ADVENTURE_PACK);
+  if (!advPack) {
+    advPack = await CompendiumCollection.createCompendium({
+      label: "📖 Aventuras do Nó",
+      name: "gambiarra-aventuras",
+      type: "JournalEntry",
+      system: "gambiarra-sys6",
+      package: "world",
+    });
+  }
+
+  let castPack = game.packs.get(WORLD_CAST_PACK);
+  if (!castPack) {
+    castPack = await CompendiumCollection.createCompendium({
+      label: "🎭 Elenco & Entidades",
+      name: "gambiarra-elenco",
+      type: "Actor",
+      system: "gambiarra-sys6",
+      package: "world",
+    });
+  }
+
+  return { advPack, castPack };
+}
+
+export async function seedWorldAdventureIfEmpty() {
+  if (!game.user.isGM) return;
+
+  const { advPack, castPack } = await ensureWorldAdventurePacks();
+  if (!advPack || !castPack) return;
+
+  await advPack.getIndex();
+  await castPack.getIndex();
+
+  if (advPack.index.size > 0 && castPack.index.size > 0) return;
+
+  const data = await fetchJson(ADVENTURE_JSON_PATH);
+
+  if (advPack.index.size === 0 && Array.isArray(data.journals) && data.journals.length) {
+    await JournalEntry.createDocuments(data.journals, { pack: advPack.collection });
+  }
+
+  if (castPack.index.size === 0 && Array.isArray(data.actors) && data.actors.length) {
+    await Actor.createDocuments(data.actors, { pack: castPack.collection });
+  }
+
+  ui.notifications.info("✅ Seed: Aventura 'O Parque dos Pixels Perdidos' e Elenco prontos nos compêndios!");
+}

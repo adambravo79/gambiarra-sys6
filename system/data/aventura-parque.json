@@ -1,0 +1,302 @@
+{
+  "journals": [
+    {
+      "name": "🎢 Aventura 01: O Parque dos Pixels Perdidos",
+      "pages": [
+        {
+          "name": "0. Introdução & Combinados do Nó",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<h2>🌱 Antes de Começar (Programadora)</h2><p>Aventura pensada para <strong>2 a 4 crianças</strong> em <strong>1 sessão (60–90 min)</strong>. Funciona como um <em>escape room narrativo</em>:</p><ul><li>Nem toda ação precisa de dados — ideias criativas funcionam direto.</li><li><strong>BUG</strong> não é punição: é o Nó reagindo e mudando a cena.</li><li>Ninguém resolve tudo sozinho.</li></ul><hr/><h3>🧩 Combinados do Nó</h3><ul><li>🛑 <strong>Pause o jogo:</strong> qualquer pessoa pode pedir pausa.</li><li>🤝 <strong>Foco no coletivo:</strong> ajudar faz parte do jogo.</li><li>📵 <strong>Tela Zero:</strong> presença total no aqui e agora.</li><li>💛 <strong>Nada de zoar o erro:</strong> toda falha vira gambiarra.</li><li>🧭 <strong>A palavra da Programadora:</strong> decide, mas sempre escuta.</li></ul><hr/><h2>📜 A Chegada ao Parque</h2><p>Os personagens despertam juntos em um <strong>parque de diversões abandonado</strong> flutuando no vazio do Nó:</p><ul><li>O céu é <strong>roxo digital</strong>, sem sol nem nuvens.</li><li>A música do carrinho de pipoca toca em <strong>loop</strong>, sempre o mesmo refrão.</li><li>As luzes piscam fora de ritmo.</li></ul><p>À frente, um grande <strong>portão de saída</strong> de ferro luminoso bloqueia o caminho com <strong>três cadeados de néon pulsante</strong>.</p><blockquote><p><strong>⚡ Primeiro Sinal do Nó:</strong> Antes do primeiro desafio, o chão vibra levemente, o ar “rasga” por um instante e as cores piscam. Este é o momento ideal para despertar o primeiro <strong>Poder Gambiarra</strong> de cada personagem (sorteie ou escolha na ficha).</p></blockquote>"
+          }
+        },
+        {
+          "name": "1. Desafio 1 — A Roda-Gigante Travada",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<h2>🎡 Cenário & Problema</h2><p>Uma enorme <strong>roda-gigante enferrujada</strong> gira rápido demais. No topo da cabine mais alta, presa por fios luminosos, está a <strong>chave do primeiro cadeado</strong>. O motor range e solta faíscas.</p><p>Escalar é perigoso, e esperar é pior — o motor está superaquecendo.</p><hr/><h3>💡 Ideias sem Dados</h3><p>Se alguém sugerir algo criativo que faça sentido no cenário (ex.: <em>“jogar o balde de pipoca no motor para travar as engrenagens”</em>), <strong>aceite sem rolagem</strong>: o motor engasga e a roda desacelera.</p><hr/><h3>🎲 Teste (se houver risco)</h3><ul><li><strong>Atributo:</strong> 🟢 Corpo</li><li><strong>Dificuldade:</strong> Normal (1 sucesso em <strong>4+</strong>)</li><li><strong>✨ Sucesso:</strong> Alguém chega perto do topo.</li><li><strong>🌟 Sucesso Forte:</strong> A roda para completamente.</li><li><strong>🐞 DEU BUG:</strong> A roda volta a girar lentamente e alguém fica preso nos cabos luminosos.</li></ul><hr/><h3>⚡ Poderes & Resultado</h3><p>Poderes como <strong>Elasticidade</strong> ou <strong>Pulo de Glitch</strong> ajudam a alcançar a chave ou soltar quem ficou preso sem resolver tudo sozinho. Com a chave em mãos, o <strong>primeiro cadeado se abre</strong>.</p>"
+          }
+        },
+        {
+          "name": "2. Desafio 2 — O Tiro ao Alvo Glitchado",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<h2>🦆 Cenário & Problema</h2><p>Para abrir o segundo cadeado, o grupo precisa derrubar <strong>10 patinhos metálicos</strong> na barraca de tiro ao alvo. O problema: os patinhos <strong>teletransportam</strong> a cada segundo, piscando de um lado para outro.</p><hr/><h3>🎒 Uso de Item: Spray de Textura</h3><p>O grupo encontra (ou usa) um <strong>Spray de Textura</strong>. Ao borrifar o trilho, ele fica grudento e os patinhos ficam mais lentos — <strong>reduzindo a dificuldade em 1 passo</strong> (Complexo → Normal).</p><hr/><h3>🎲 Teste</h3><ul><li><strong>Atributo:</strong> 🔵 Mente (calcular o padrão) ou 🟢 Corpo (pontaria rápida)</li><li><strong>Dificuldade:</strong> Complexo (2 sucessos em <strong>4+</strong>) — ou Normal (1 sucesso em <strong>4+</strong>) com o Spray de Textura.</li><li><strong>✨ Sucesso:</strong> Os patinhos caem e o segundo cadeado se rompe.</li><li><strong>🌟 Sucesso Forte:</strong> A barraca entra em “modo jackpot”, jorrando tickets de luz que revelam uma dica para o labirinto.</li><li><strong>🐞 DEU BUG:</strong> Os patinhos se multiplicam, o tempo aperta e uma <strong>Criatura de Erro</strong> surge observando a barraca.</li></ul>"
+          }
+        },
+        {
+          "name": "3. Desafio 3 — O Labirinto de Espelhos",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<h2>🪞 Cenário & Problema</h2><p>O último cadeado protege a entrada do <strong>Labirinto de Espelhos</strong>. Cada espelho reflete versões distorcidas dos personagens, medos antigos, erros e BUGs do próprio Nó.</p><hr/><h3>🫱 Teste de União</h3><p>Para não se perderem nos reflexos falsos, os personagens precisam <strong>dar as mãos e agir juntos</strong>:</p><ul><li><strong>Atributo:</strong> 🔴 Coração</li><li><strong>Dificuldade:</strong> Épico (2 sucessos em <strong>5+</strong>)</li><li><strong>✨ Sucesso:</strong> O grupo atravessa unido e o último cadeado se desfaz.</li><li><strong>🌟 Sucesso Forte:</strong> Os espelhos viram janelas transparentes, mostrando o caminho direto até o portal.</li><li><strong>🐞 DEU BUG:</strong> Os reflexos ganham vida própria e tentam separar o grupo dentro do labirinto.</li></ul><hr/><h3>⚡ Poderes em Ação</h3><ul><li><strong>Alterar Tamanho:</strong> Ficar minúsculo para explorar frestas entre os espelhos.</li><li><strong>Invisibilidade Digital:</strong> Trocar de lugar com um reflexo-vírus.</li><li><strong>Luz Neon:</strong> Acalmar os espelhos distorcidos por alguns segundos.</li></ul>"
+          }
+        },
+        {
+          "name": "4. A Pessoa Estranha & Conclusão",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<h2>👤 Intervenção: A Pessoa Estranha</h2><p>Use apenas se o grupo travar completamente ou se um BUG escalar demais. A estática sobe pelo chão e, de trás de um carrinho de algodão-doce, desliza <strong>A Pessoa Estranha</strong>:</p><blockquote><p><em>“Vocês estão… bem enrolados. Posso ajudar. Mas aqui é o Nó e ele sempre cobra um preço. Eu paro o tempo e solto seu amigo. Em troca… o algodão-doce deste parque nunca mais terá sabor.”</em></p></blockquote><p>Se aceitarem (teste opcional de <strong>🔴 Coração — Épico</strong> para medir o peso do custo), o problema se resolve, mas o algodão-doce passa a ter gosto de papelão para sempre.</p><hr/><h2>💎 Conclusão — O Portal se Abre</h2><p>Com os três cadeados abertos, eles explodem em <strong>confetes de pixels</strong>. No centro da praça, o chão vira <strong>água de néon azul</strong> e um redemoinho se forma, revelando lentamente um <strong>Barco Pirata feito de madeira de código</strong>.</p><blockquote><p><em>“Parabéns, viajantes. Vocês escaparam do parque. Mas o sinal aponta para o horizonte. Próxima parada: <strong>O Mar dos Bits Perdidos</strong>.”</em></p></blockquote>"
+          }
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "name": "Léo (A Atleta)",
+      "type": "character",
+      "img": "icons/svg/mystery-man.svg",
+      "system": {
+        "attributes": {
+          "corpo": { "value": 4 },
+          "mente": { "value": 1 },
+          "coracao": { "value": 1 }
+        },
+        "meta": {
+          "arquetipoKey": "atleta",
+          "arquetipoNome": "A Atleta",
+          "arquetipoIcon": "🏃‍♀️",
+          "arquetipoDescricao": "Supera os limites do corpo: corre, salta e vai além do possível.",
+          "arquetipoComoAjuda": "Ganha tempo pro grupo: resgata, alcança, atravessa e segura o risco físico.",
+          "arquetipoQuandoBrilha": "Fugas, saltos, escaladas, manobras rápidas, perigo imediato.",
+          "arquetipoPoderSugerido": "Pulo de Glitch",
+          "arquetipoItemInicial": "Pulseira de Modo Alternativo",
+          "arquetipoTagline": "“Alcança. Confia.”",
+          "modoLivre": false
+        }
+      },
+      "items": [
+        {
+          "name": "Elasticidade",
+          "type": "poder",
+          "img": "icons/svg/lightning.svg",
+          "system": {
+            "descricao": "Estica membros para alcançar lugares distantes ou segurar aliados.",
+            "categoria": "Movimento e Espaço",
+            "estado": "ativo",
+            "usos": 0,
+            "limiteAtivo": 2,
+            "limiteFora": 3,
+            "efeitosPossiveis": [],
+            "obsSeguranca": "",
+            "origem": "aventura-pronta"
+          }
+        },
+        {
+          "name": "Pulseira de Modo Alternativo",
+          "type": "item",
+          "img": "icons/equipment/wrist/bracer-glowing-blue.webp",
+          "system": {
+            "descricao": "Não te deixa mais forte, mas muda ‘por onde’ você tenta — registrando que você trocou o atributo do desafio.",
+            "categoria": "direcao",
+            "tipoItem": "consumivel",
+            "cargasMax": 2,
+            "cargas": 2,
+            "usado": false,
+            "efeito": "trocar"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bia (A Inventora)",
+      "type": "character",
+      "img": "icons/svg/mystery-man.svg",
+      "system": {
+        "attributes": {
+          "corpo": { "value": 2 },
+          "mente": { "value": 3 },
+          "coracao": { "value": 1 }
+        },
+        "meta": {
+          "arquetipoKey": "inventora",
+          "arquetipoNome": "A Inventora",
+          "arquetipoIcon": "🔧",
+          "arquetipoDescricao": "Conserta, adapta e cria gambiarras físicas.",
+          "arquetipoComoAjuda": "Transforma sucata em solução: conserta, melhora e inventa ferramentas na hora.",
+          "arquetipoQuandoBrilha": "Coisas quebradas, travadas, portas fechadas, mecanismos estranhos.",
+          "arquetipoPoderSugerido": "Conserto Rápido",
+          "arquetipoItemInicial": "Chave (Quase) Universal",
+          "arquetipoTagline": "“Se não existe, a gente cria.”",
+          "modoLivre": false
+        }
+      },
+      "items": [
+        {
+          "name": "Mãos de Faísca",
+          "type": "poder",
+          "img": "icons/svg/lightning.svg",
+          "system": {
+            "descricao": "Gera eletricidade controlada para carregar baterias ou religar circuitos.",
+            "categoria": "Combate e Defesa",
+            "estado": "ativo",
+            "usos": 0,
+            "limiteAtivo": 2,
+            "limiteFora": 3,
+            "efeitosPossiveis": [],
+            "obsSeguranca": "Prefira ‘carregar’ e ‘religar’, não machucar.",
+            "origem": "aventura-pronta"
+          }
+        },
+        {
+          "name": "Spray de Textura",
+          "type": "item",
+          "img": "icons/consumables/potions/potion-bottle-corked-purple.webp",
+          "system": {
+            "descricao": "Deixa superfícies e trilhos grudentos, deixando alvos rápidos mais lentos e fáceis de acertar.",
+            "categoria": "gambiarra",
+            "tipoItem": "consumivel",
+            "cargasMax": 2,
+            "cargas": 2,
+            "usado": false,
+            "efeito": "reduzir"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Maya (A Amiga)",
+      "type": "character",
+      "img": "icons/svg/mystery-man.svg",
+      "system": {
+        "attributes": {
+          "corpo": { "value": 2 },
+          "mente": { "value": 1 },
+          "coracao": { "value": 3 }
+        },
+        "meta": {
+          "arquetipoKey": "amiga",
+          "arquetipoNome": "A Amiga",
+          "arquetipoIcon": "💞",
+          "arquetipoDescricao": "Sente o Nó, conversa com tudo e entende emoções.",
+          "arquetipoComoAjuda": "Acalma, conecta e dá coragem: resolve conflitos antes que virem BUG.",
+          "arquetipoQuandoBrilha": "Medo, tristeza, brigas, vergonha, decisões que mexem com sentimentos.",
+          "arquetipoPoderSugerido": "Laço de Coragem",
+          "arquetipoItemInicial": "Pulseira de Modo Alternativo",
+          "arquetipoTagline": "“Eu tô com você.”",
+          "modoLivre": false
+        }
+      },
+      "items": [
+        {
+          "name": "Luz Neon",
+          "type": "poder",
+          "img": "icons/svg/lightning.svg",
+          "system": {
+            "descricao": "Emana um brilho suave que ilumina o escuro e acalma ambientes instáveis.",
+            "categoria": "Utilidade e Suporte",
+            "estado": "ativo",
+            "usos": 0,
+            "limiteAtivo": 2,
+            "limiteFora": 3,
+            "efeitosPossiveis": [],
+            "obsSeguranca": "",
+            "origem": "aventura-pronta"
+          }
+        },
+        {
+          "name": "Frasco Vazio",
+          "type": "item",
+          "img": "icons/consumables/potions/bottle-round-empty-glass.webp",
+          "system": {
+            "descricao": "Pode guardar qualquer coisa… sons, luzes, estática ou até uma ideia solta no ar.",
+            "categoria": "estranho",
+            "tipoItem": "consumivel",
+            "cargasMax": 1,
+            "cargas": 1,
+            "usado": false,
+            "efeito": "hackear"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Theo (O Explorador)",
+      "type": "character",
+      "img": "icons/svg/mystery-man.svg",
+      "system": {
+        "attributes": {
+          "corpo": { "value": 3 },
+          "mente": { "value": 2 },
+          "coracao": { "value": 1 }
+        },
+        "meta": {
+          "arquetipoKey": "exploradora",
+          "arquetipoNome": "A Exploradora",
+          "arquetipoIcon": "🧭",
+          "arquetipoDescricao": "Curiosa, rápida, sempre em movimento.",
+          "arquetipoComoAjuda": "Descobre caminhos, lê o ambiente e puxa o grupo para o próximo passo.",
+          "arquetipoQuandoBrilha": "Mapas confusos, passagens secretas, perseguições, lugares novos.",
+          "arquetipoPoderSugerido": "Mapa Vivo",
+          "arquetipoItemInicial": "Terminal Fantasma",
+          "arquetipoTagline": "“Se tem um caminho, eu acho.”",
+          "modoLivre": false
+        }
+      },
+      "items": [
+        {
+          "name": "Alterar Tamanho",
+          "type": "poder",
+          "img": "icons/svg/lightning.svg",
+          "system": {
+            "descricao": "Pode encolher até o tamanho de um rato ou crescer 3 metros por alguns segundos.",
+            "categoria": "Utilidade e Suporte",
+            "estado": "ativo",
+            "usos": 0,
+            "limiteAtivo": 2,
+            "limiteFora": 3,
+            "efeitosPossiveis": [],
+            "obsSeguranca": "Evite cenas claustrofóbicas; combine com o grupo.",
+            "origem": "aventura-pronta"
+          }
+        },
+        {
+          "name": "Bússola Estranha",
+          "type": "item",
+          "img": "icons/tools/navigation/compass-brass-blue.webp",
+          "system": {
+            "descricao": "Aponta para algo importante na cena ou no Nó, nunca para o norte.",
+            "categoria": "direcao",
+            "tipoItem": "reliquia",
+            "cargasMax": 1,
+            "cargas": 1,
+            "usado": false,
+            "efeito": "reduzir"
+          }
+        }
+      ]
+    },
+    {
+      "name": "👤 A Pessoa Estranha (O Arquivo Externo)",
+      "type": "npc",
+      "img": "icons/svg/mystery-man.svg",
+      "system": {
+        "description": "Veste um sobretudo longo de sombra sólida e pixels, com máscara de vidro escuro refletindo códigos verdes. Desliza sem tocar o chão. Nunca ajuda de graça — oferece pactos com custos narrativos quando o grupo está em impasse.",
+        "threat": "epico"
+      }
+    },
+    {
+      "name": "👹 Criatura de Erro (Guardião Pixelado)",
+      "type": "npc",
+      "img": "icons/svg/daze.svg",
+      "system": {
+        "description": "Feita de estática e pixels quebrados. Bloqueia passagens repetindo funções antigas (‘ACESSO… ACESSO…’). Pode ser acalmada com 🔴 Coração (Normal 4+), enganada com 🔵 Mente ou contornada com 🟢 Corpo.",
+        "threat": "normal"
+      }
+    },
+    {
+      "name": "👁️ Sentinela de Observação",
+      "type": "npc",
+      "img": "icons/svg/eye.svg",
+      "system": {
+        "description": "Agente silencioso do Circuito. Não fala, apenas segue o grupo à distância criando tensão quando abusam de atalhos ou pactos. Desafio típico: 🔵 Mente — BUG Leve (5+).",
+        "threat": "bug"
+      }
+    }
+  ]
+}
